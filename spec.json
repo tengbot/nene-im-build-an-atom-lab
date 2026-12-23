@@ -1,0 +1,31 @@
+{
+  "name": "Build an Atom Simulator",
+  "url": "https://nene.im/build-an-atom",
+  "brand": "I'm Nene",
+  "cost": "100% free, zero login",
+  "elements_covered": "1-18 (Hydrogen through Argon)",
+  "controls": {
+    "protons": "1-18 (sets element Z)",
+    "neutrons": "0-24 (sets isotope mass & stability)",
+    "electrons": "0-20 (sets net charge & Bohr shells)"
+  },
+  "bohr_shells": {
+    "K": 2,
+    "L": 8,
+    "M": 8
+  },
+  "presets": [
+    "Hydrogen-1",
+    "Carbon-12",
+    "Carbon-14",
+    "Oxygen-16",
+    "Neon-20",
+    "Sodium Na+",
+    "Fluoride F-",
+    "Argon-40"
+  ],
+  "references": [
+    "IUPAC Commission on Isotopic Abundances and Atomic Weights",
+    "NIST Physical Reference Data / NUBASE"
+  ]
+}
